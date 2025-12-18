@@ -1,0 +1,1318 @@
+
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# nyc test coverage
+.nyc_output
+
+# Grunt intermediate storage
+.grunt
+
+# Bower dependency directory
+bower_components
+
+# node-waf configuration
+.lock-wscript
+
+# Compiled binary addons
+build/Release
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Optional npm cache directory
+.npm
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# dotenv environment variables
+.env
+.env.development.local
+.env.test.local
+.env.production.local
+.env.local
+
+# Build outputs
+dist/
+build/
+out/
+
+# Temporary files
+tmp/
+temp/
+
+# Cache directories
+.cache/
+.parcel-cache/
+
+# Test coverage
+coverage/
+
+# Storybook build outputs
+storybook-static
+
+# Local development
+.local/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+logs
+*.log
+
+# Vite
+dist-ssr
+*.local
+
+# TypeScript
+*.tsbuildinfo
+
+# ESLint
+.eslintcache
+
+# Prettier
+.prettierignore
+
+# Stylelint
+.stylelintcache
+
+# Package manager lock files (keep one based on your preference)
+# yarn.lock
+# package-lock.json
+# pnpm-lock.yaml
+
+# Local Netlify folder
+.netlify
+
+# Local Vercel folder
+.vercel
+
+# Local Serverless folder
+.serverless
+
+# Local Firebase folder
+.firebase
+
+# Local Amplify folder
+.amplify
+
+# Local Heroku folder
+.heroku
+
+# Local AWS Amplify folder
+.aws-amplify
+
+# Local Google Cloud folder
+.gcloud
+
+# Local Azure folder
+.azure
+
+# Local DigitalOcean folder
+.digitalocean
+
+# Local GitLab folder
+.gitlab
+
+# Local Bitbucket folder
+.bitbucket
+
+# Local GitHub folder
+.github
+
+# Local Docker folder
+.docker
+
+# Local Kubernetes folder
+.kubernetes
+
+# Local Terraform folder
+.terraform
+
+# Local Ansible folder
+.ansible
+
+# Local Puppet folder
+.puppet
+
+# Local Chef folder
+.chef
+
+# Local Salt folder
+.salt
+
+# Local Jenkins folder
+.jenkins
+
+# Local CircleCI folder
+.circleci
+
+# Local Travis CI folder
+.travis
+
+# Local AppVeyor folder
+.appveyor
+
+# Local CodeShip folder
+.codeship
+
+# Local Bamboo folder
+.bamboo
+
+# Local TeamCity folder
+.teamcity
+
+# Local Jenkins X folder
+.jenkinsx
+
+# Local Drone CI folder
+.drone
+
+# Local Semaphore folder
+.semaphore
+
+# Local Buddy folder
+.buddy
+
+# Local Buildkite folder
+.buildkite
+
+# Local GitLab Runner folder
+.gitlab-runner
+
+# Local GitHub Actions folder
+.github/workflows/
+
+# Local GitHub Self-hosted Runners folder
+.github/runners/
+
+# Local GitHub Packages folder
+.github/packages/
+
+# Local GitHub Container Registry folder
+.github/container-registry/
+
+# Local GitHub Dependabot folder
+.github/dependabot/
+
+# Local GitHub Code Scanning folder
+.github/code-scanning/
+
+# Local GitHub Secret Scanning folder
+.github/secret-scanning/
+
+# Local GitHub Security Advisories folder
+.github/security-advisories/
+
+# Local GitHub Security Alerts folder
+.github/security-alerts/
+
+# Local GitHub Security Insights folder
+.github/security-insights/
+
+# Local GitHub Security Overview folder
+.github/security-overview/
+
+# Local GitHub Security Settings folder
+.github/security-settings/
+
+# Local GitHub Security Policies folder
+.github/security-policies/
+
+# Local GitHub Security Rules folder
+.github/security-rules/
+
+# Local GitHub Security Tools folder
+.github/security-tools/
+
+# Local GitHub Security Workflows folder
+.github/security-workflows/
+
+# Local GitHub Security Automations folder
+.github/security-automations/
+
+# Local GitHub Security Integrations folder
+.github/security-integrations/
+
+# Local GitHub Security APIs folder
+.github/security-apis/
+
+# Local GitHub Security SDKs folder
+.github/security-sdks/
+
+# Local GitHub Security Libraries folder
+.github/security-libraries/
+
+# Local GitHub Security Frameworks folder
+.github/security-frameworks/
+
+# Local GitHub Security Templates folder
+.github/security-templates/
+
+# Local GitHub Security Examples folder
+.github/security-examples/
+
+# Local GitHub Security Documentation folder
+.github/security-documentation/
+
+# Local GitHub Security Tutorials folder
+.github/security-tutorials/
+
+# Local GitHub Security Guides folder
+.github/security-guides/
+
+# Local GitHub Security Best Practices folder
+.github/security-best-practices/
+
+# Local GitHub Security Tips folder
+.github/security-tips/
+
+# Local GitHub Security Tricks folder
+.github/security-tricks/
+
+# Local GitHub Security Hacks folder
+.github/security-hacks/
+
+# Local GitHub Security Techniques folder
+.github/security-techniques/
+
+# Local GitHub Security Methods folder
+.github/security-methods/
+
+# Local GitHub Security Approaches folder
+.github/security-approaches/
+
+# Local GitHub Security Strategies folder
+.github/security-strategies/
+
+# Local GitHub Security Plans folder
+.github/security-plans/
+
+# Local GitHub Security Solutions folder
+.github/security-solutions/
+
+# Local GitHub Security Fixes folder
+.github/security-fixes/
+
+# Local GitHub Security Patches folder
+.github/security-patches/
+
+# Local GitHub Security Updates folder
+.github/security-updates/
+
+# Local GitHub Security Upgrades folder
+.github/security-upgrades/
+
+# Local GitHub Security Improvements folder
+.github/security-improvements/
+
+# Local GitHub Security Enhancements folder
+.github/security-enhancements/
+
+# Local GitHub Security Optimizations folder
+.github/security-optimizations/
+
+# Local GitHub Security Performance folder
+.github/security-performance/
+
+# Local GitHub Security Speed folder
+.github/security-speed/
+
+# Local GitHub Security Efficiency folder
+.github/security-efficiency/
+
+# Local GitHub Security Productivity folder
+.github/security-productivity/
+
+# Local GitHub Security Workflow folder
+.github/security-workflow/
+
+# Local GitHub Security Process folder
+.github/security-process/
+
+# Local GitHub Security Pipeline folder
+.github/security-pipeline/
+
+# Local GitHub Security CI/CD folder
+.github/security-ci-cd/
+
+# Local GitHub Security DevOps folder
+.github/security-devops/
+
+# Local GitHub Security DevSecOps folder
+.github/security-devsecops/
+
+# Local GitHub Security SecDevOps folder
+.github/security-secdevops/
+
+# Local GitHub Security DevSecOps Pipeline folder
+.github/security-devsecops-pipeline/
+
+# Local GitHub Security DevSecOps Workflow folder
+.github/security-devsecops-workflow/
+
+# Local GitHub Security DevSecOps Process folder
+.github/security-devsecops-process/
+
+# Local GitHub Security DevSecOps Strategy folder
+.github/security-devsecops-strategy/
+
+# Local GitHub Security DevSecOps Plan folder
+.github/security-devsecops-plan/
+
+# Local GitHub Security DevSecOps Solution folder
+.github/security-devsecops-solution/
+
+# Local GitHub Security DevSecOps Implementation folder
+.github/security-devsecops-implementation/
+
+# Local GitHub Security DevSecOps Deployment folder
+.github/security-devsecops-deployment/
+
+# Local GitHub Security DevSecOps Monitoring folder
+.github/security-devsecops-monitoring/
+
+# Local GitHub Security DevSecOps Alerting folder
+.github/security-devsecops-alerting/
+
+# Local GitHub Security DevSecOps Reporting folder
+.github/security-devsecops-reporting/
+
+# Local GitHub Security DevSecOps Analytics folder
+.github/security-devsecops-analytics/
+
+# Local GitHub Security DevSecOps Insights folder
+.github/security-devsecops-insights/
+
+# Local GitHub Security DevSecOps Metrics folder
+.github/security-devsecops-metrics/
+
+# Local GitHub Security DevSecOps KPIs folder
+.github/security-devsecops-kpis/
+
+# Local GitHub Security DevSecOps SLAs folder
+.github/security-devsecops-incident-slas/
+
+# Local GitHub Security DevSecOps SLOs folder
+.github/security-devsecos-slos/
+
+# Local GitHub Security DevSecOps SLIs folder
+.github/security-devsecos-slis/
+
+# Local GitHub Security DevSecOps Error Budgets folder
+.github/security-devsecops-incident-error-budgets/
+
+# Local GitHub Security DevSecOps Incident Response folder
+.github/security-devsecops-incident-response/
+
+# Local GitHub Security DevSecOps Incident Management folder
+.github/security-devsecops-incident-management/
+
+# Local GitHub Security DevSecOps Incident Tracking folder
+.github/security-devsecops-incident-tracking/
+
+# Local GitHub Security DevSecOps Incident Resolution folder
+.github/security-devsecops-incident-resolution/
+
+# Local GitHub Security DevSecOps Incident Prevention folder
+.github/security-devsecops-incident-prevention/
+
+# Local GitHub Security DevSecOps Incident Mitigation folder
+.github/security-devsecops-incident-mitigation/
+
+# Local GitHub Security DevSecOps Incident Recovery folder
+.github/security-devsecops-incident-recovery/
+
+# Local GitHub Security DevSecOps Incident Analysis folder
+.github/security-devsecops-incident-analysis/
+
+# Local GitHub Security DevSecOps Incident Review folder
+.github/security-devsecops-incident-review/
+
+# Local GitHub Security DevSecOps Incident Learning folder
+.github/security-devsecops-incident-learning/
+
+# Local GitHub Security DevSecOps Incident Documentation folder
+.github/security-devsecops-incident-documentation/
+
+# Local GitHub Security DevSecOps Incident Communication folder
+.github/security-devsecops-incident-communication/
+
+# Local GitHub Security DevSecOps Incident Coordination folder
+.github/security-devsecops-incident-coordination/
+
+# Local GitHub Security DevSecOps Incident Collaboration folder
+.github/security-devsecops-incident-collaboration/
+
+# Local GitHub Security DevSecOps Incident Escalation folder
+.github/security-devsecops-incident-escalation/
+
+# Local GitHub Security DevSecOps Incident De-escalation folder
+.github/security-devsecops-incident-de-escalation/
+
+# Local GitHub Security DevSecOps Incident Triage folder
+.github/security-devsecops-incident-triage/
+
+# Local GitHub Security DevSecOps Incident Prioritization folder
+.github/security-devsecops-incident-prioritization/
+
+# Local GitHub Security DevSecOps Incident Classification folder
+.github/security-devsecops-incident-classification/
+
+# Local GitHub Security DevSecOps Incident Categorization folder
+.github/security-devsecops-incident-categorization/
+
+# Local GitHub Security DevSecOps Incident Tagging folder
+.github/security-devsecops-incident-tagging/
+
+# Local GitHub Security DevSecOps Incident Labeling folder
+.github/security-devsecops-incident-labeling/
+
+# Local GitHub Security DevSecOps Incident Annotation folder
+.github/security-devsecops-incident-annotation/
+
+# Local GitHub Security DevSecOps Incident Documentation folder
+.github/security-devsecops-incident-documentation/
+
+# Local GitHub Security DevSecOps Incident Reporting folder
+.github/security-devsecops-incident-reporting/
+
+# Local GitHub Security DevSecOps Incident Analytics folder
+.github/security-devsecops-incident-analytics/
+
+# Local GitHub Security DevSecOps Incident Metrics folder
+.github/security-devsecops-incident-metrics/
+
+# Local GitHub Security DevSecOps Incident KPIs folder
+.github/security-devsecops-incident-kpis/
+
+# Local GitHub Security DevSecOps Incident SLAs folder
+.github/security-devsecops-incident-slas/
+
+# Local GitHub Security DevSecOps Incident SLOs folder
+.github/security-devsecos-slos/
+
+# Local GitHub Security DevSecOps Incident SLIs folder
+.github/security-devsecos-slis/
+
+# Local GitHub Security DevSecOps Incident Error Budgets folder
+.github/security-devsecops-incident-error-budgets/
+
+# Local GitHub Security DevSecOps Incident Response folder
+.github/security-devsecops-incident-response/
+
+# Local GitHub Security DevSecOps Incident Management folder
+.github/security-devsecops-incident-management/
+
+# Local GitHub Security DevSecOps Incident Tracking folder
+.github/security-devsecops-incident-tracking/
+
+# Local GitHub Security DevSecOps Incident Resolution folder
+.github/security-devsecops-incident-resolution/
+
+# Local GitHub Security DevSecOps Incident Prevention folder
+.github/security-devsecops-incident-prevention/
+
+# Local GitHub Security DevSecOps Incident Mitigation folder
+.github/security-devsecops-incident-mitigation/
+
+# Local GitHub Security DevSecOps Incident Recovery folder
+.github/security-devsecops-incident-recovery/
+
+# Local GitHub Security DevSecOps Incident Analysis folder
+.github/security-devsecops-incident-analysis/
+
+# Local GitHub Security DevSecOps Incident Review folder
+.github/security-devsecops-incident-review/
+
+# Local GitHub Security DevSecOps Incident Learning folder
+.github/security-devsecops-incident-learning/
+
+# Local GitHub Security DevSecOps Incident Documentation folder
+.github/security-devsecops-incident-documentation/
+
+# Local GitHub Security DevSecOps Incident Communication folder
+.github/security-devsecops-incident-communication/
+
+# Local GitHub Security DevSecOps Incident Coordination folder
+.github/security-devsecops-incident-coordination/
+
+# Local GitHub Security DevSecOps Incident Collaboration folder
+.github/security-devsecops-incident-collaboration/
+
+# Local GitHub Security DevSecOps Incident Escalation folder
+.github/security-devsecops-incident-escalation/
+
+# Local GitHub Security DevSecOps Incident De-escalation folder
+.github/security-devsecops-incident-de-escalation/
+
+# Local GitHub Security DevSecOps Incident Triage folder
+.github/security-devsecops-incident-triage/
+
+# Local GitHub Security DevSecOps Incident Prioritization folder
+.github/security-devsecops-incident-prioritization/
+
+# Local GitHub Security DevSecOps Incident Classification folder
+.github/security-devsecops-incident-classification/
+
+# Local GitHub Security DevSecOps Incident Categorization folder
+.github/security-devsecops-incident-categorization/
+
+# Local GitHub Security DevSecOps Incident Tagging folder
+.github/security-devsecops-incident-tagging/
+
+# Local GitHub Security DevSecOps Incident Labeling folder
+.github/security-devsecops-incident-labeling/
+
+# Local GitHub Security DevSecOps Incident Annotation folder
+.github/security-devsecops-incident-annotation/
+
+# Local GitHub Security DevSecOps Incident Documentation folder
+.github/security-devsecops-incident-documentation/
+
+# Local GitHub Security DevSecOps Incident Reporting folder
+.github/security-devsecops-incident-reporting/
+
+# Local GitHub Security DevSecOps Incident Analytics folder
+.github/security-devsecops-incident-analytics/
+
+# Local GitHub Security DevSecOps Incident Metrics folder
+.github/security-devsecops-incident-metrics/
+
+# Local GitHub Security DevSecOps Incident KPIs folder
+.github/security-devsecops-incident-kpis/
+
+# Local GitHub Security DevSecOps Incident SLAs folder
+.github/security-devsecops-incident-slas/
+
+# Local GitHub Security DevSecOps Incident SLOs folder
+.github/security-devsecos-slos/
+
+# Local GitHub Security DevSecOps Incident SLIs folder
+.github/security-devsecos-slis/
+
+# Local GitHub Security DevSecOps Incident Error Budgets folder
+.github/security-devsecops-incident-error-budgets/
+
+# Local GitHub Security DevSecOps Incident Response folder
+.github/security-devsecops-incident-response/
+
+# Local GitHub Security DevSecOps Incident Management folder
+.github/security-devsecops-incident-management/
+
+# Local GitHub Security DevSecOps Incident Tracking folder
+.github/security-devsecops-incident-tracking/
+
+# Local GitHub Security DevSecOps Incident Resolution folder
+.github/security-devsecops-incident-resolution/
+
+# Local GitHub Security DevSecOps Incident Prevention folder
+.github/security-devsecops-incident-prevention/
+
+# Local GitHub Security DevSecOps Incident Mitigation folder
+.github/security-devsecops-incident-mitigation/
+
+# Local GitHub Security DevSecOps Incident Recovery folder
+.github/security-devsecops-incident-recovery/
+
+# Local GitHub Security DevSecOps Incident Analysis folder
+.github/security-devsecops-incident-analysis/
+
+# Local GitHub Security DevSecOps Incident Review folder
+.github/security-devsecops-incident-review/
+
+# Local GitHub Security DevSecOps Incident Learning folder
+.github/security-devsecops-incident-learning/
+
+# Local GitHub Security DevSecOps Incident Documentation folder
+.github/security-devsecops-incident-documentation/
+
+# Local GitHub Security DevSecOps Incident Communication folder
+.github/security-devsecops-incident-communication/
+
+# Local GitHub Security DevSecOps Incident Coordination folder
+.github/security-devsecops-incident-coordination/
+
+# Local GitHub Security DevSecOps Incident Collaboration folder
+.github/security-devsecops-incident-collaboration/
+
+# Local GitHub Security DevSecOps Incident Escalation folder
+.github/security-devsecops-incident-escalation/
+
+# Local GitHub Security DevSecOps Incident De-escalation folder
+.github/security-devsecops-incident-de-escalation/
+
+# Local GitHub Security DevSecOps Incident Triage folder
+.github/security-devsecops-incident-triage/
+
+# Local GitHub Security DevSecOps Incident Prioritization folder
+.github/security-devsecops-incident-prioritization/
+
+# Local GitHub Security DevSecOps Incident Classification folder
+.github/security-devsecops-incident-classification/
+
+# Local GitHub Security DevSecOps Incident Categorization folder
+.github/security-devsecops-incident-categorization/
+
+# Local GitHub Security DevSecOps Incident Tagging folder
+.github/security-devsecops-incident-tagging/
+
+# Local GitHub Security DevSecOps Incident Labeling folder
+.github/security-devsecops-incident-labeling/
+
+# Local GitHub Security DevSecOps Incident Annotation folder
+.github/security-devsecops-incident-annotation/
+
+# Local GitHub Security DevSecOps Incident Documentation folder
+.github/security-devsecops-incident-documentation/
+
+# Local GitHub Security DevSecOps Incident Reporting folder
+.github/security-devsecops-incident-reporting/
+
+# Local GitHub Security DevSecOps Incident Analytics folder
+.github/security-devsecops-incident-analytics/
+
+# Local GitHub Security DevSecOps Incident Metrics folder
+.github/security-devsecops-incident-metrics/
+
+# Local GitHub Security DevSecOps Incident KPIs folder
+.github/security-devsecops-incident-kpis/
+
+# Local GitHub Security DevSecOps Incident SLAs folder
+.github/security-devsecops-incident-slas/
+
+# Local GitHub Security DevSecOps Incident SLOs folder
+.github/security-devsecos-slos/
+
+# Local GitHub Security DevSecOps Incident SLIs folder
+.github/security-devsecos-slis/
+
+# Local GitHub Security DevSecOps Incident Error Budgets folder
+.github/security-devsecops-incident-error-budgets/
+
+# Local GitHub Security DevSecOps Incident Response folder
+.github/security-devsecops-incident-response/
+
+# Local GitHub Security DevSecOps Incident Management folder
+.github/security-devsecops-incident-management/
+
+# Local GitHub Security DevSecOps Incident Tracking folder
+.github/security-devsecops-incident-tracking/
+
+# Local GitHub Security DevSecOps Incident Resolution folder
+.github/security-devsecops-incident-resolution/
+
+# Local GitHub Security DevSecOps Incident Prevention folder
+.github/security-devsecops-incident-prevention/
+
+# Local GitHub Security DevSecOps Incident Mitigation folder
+.github/security-devsecops-incident-mitigation/
+
+# Local GitHub Security DevSecOps Incident Recovery folder
+.github/security-devsecops-incident-recovery/
+
+# Local GitHub Security DevSecOps Incident Analysis folder
+.github/security-devsecops-incident-analysis/
+
+# Local GitHub Security DevSecOps Incident Review folder
+.github/security-devsecops-incident-review/
+
+# Local GitHub Security DevSecOps Incident Learning folder
+.github/security-devsecops-incident-learning/
+
+# Local GitHub Security DevSecOps Incident Documentation folder
+.github/security-devsecops-incident-documentation/
+
+# Local GitHub Security DevSecOps Incident Communication folder
+.github/security-devsecops-incident-communication/
+
+# Local GitHub Security DevSecOps Incident Coordination folder
+.github/security-devsecops-incident-coordination/
+
+# Local GitHub Security DevSecOps Incident Collaboration folder
+.github/security-devsecops-incident-collaboration/
+
+# Local GitHub Security DevSecOps Incident Escalation folder
+.github/security-devsecops-incident-escalation/
+
+# Local GitHub Security DevSecOps Incident De-escalation folder
+.github/security-devsecops-incident-de-escalation/
+
+# Local GitHub Security DevSecOps Incident Triage folder
+.github/security-devsecops-incident-triage/
+
+# Local GitHub Security DevSecOps Incident Prioritization folder
+.github/security-devsecops-incident-prioritization/
+
+# Local GitHub Security DevSecOps Incident Classification folder
+.github/security-devsecops-incident-classification/
+
+# Local GitHub Security DevSecOps Incident Categorization folder
+.github/security-devsecops-incident-categorization/
+
+# Local GitHub Security DevSecOps Incident Tagging folder
+.github/security-devsecops-incident-tagging/
+
+# Local GitHub Security DevSecOps Incident Labeling folder
+.github/security-devsecops-incident-labeling/
+
+# Local GitHub Security DevSecOps Incident Annotation folder
+.github/security-devsecops-incident-annotation/
+
+# Local GitHub Security DevSecOps Incident Documentation folder
+.github/security-devsecops-incident-documentation/
+
+# Local GitHub Security DevSecOps Incident Reporting folder
+.github/security-devsecops-incident-reporting/
+
+# Local GitHub Security DevSecOps Incident Analytics folder
+.github/security-devsecops-incident-analytics/
+
+# Local GitHub Security DevSecOps Incident Metrics folder
+.github/security-devsecops-incident-metrics/
+
+# Local GitHub Security DevSecOps Incident KPIs folder
+.github/security-devsecops-incident-kpis/
+
+# Local GitHub Security DevSecOps Incident SLAs folder
+.github/security-devsecops-incident-slas/
+
+# Local GitHub Security DevSecOps Incident SLOs folder
+.github/security-devsecos-slos/
+
+# Local GitHub Security DevSecOps Incident SLIs folder
+.github/security-devsecos-slis/
+
+# Local GitHub Security DevSecOps Incident Error Budgets folder
+.github/security-devsecops-incident-error-budgets/
+
+# Local GitHub Security DevSecOps Incident Response folder
+.github/security-devsecops-incident-response/
+
+# Local GitHub Security DevSecOps Incident Management folder
+.github/security-devsecops-incident-management/
+
+# Local GitHub Security DevSecOps Incident Tracking folder
+.github/security-devsecops-incident-tracking/
+
+# Local GitHub Security DevSecOps Incident Resolution folder
+.github/security-devsecops-incident-resolution/
+
+# Local GitHub Security DevSecOps Incident Prevention folder
+.github/security-devsecops-incident-prevention/
+
+# Local GitHub Security DevSecOps Incident Mitigation folder
+.github/security-devsecops-incident-mitigation/
+
+# Local GitHub Security DevSecOps Incident Recovery folder
+.github/security-devsecops-incident-recovery/
+
+# Local GitHub Security DevSecOps Incident Analysis folder
+.github/security-devsecops-incident-analysis/
+
+# Local GitHub Security DevSecOps Incident Review folder
+.github/security-devsecops-incident-review/
+
+# Local GitHub Security DevSecOps Incident Learning folder
+.github/security-devsecops-incident-learning/
+
+# Local GitHub Security DevSecOps Incident Documentation folder
+.github/security-devsecops-incident-documentation/
+
+# Local GitHub Security DevSecOps Incident Communication folder
+.github/security-devsecops-incident-communication/
+
+# Local GitHub Security DevSecOps Incident Coordination folder
+.github/security-devsecops-incident-coordination/
+
+# Local GitHub Security DevSecOps Incident Collaboration folder
+.github/security-devsecops-incident-collaboration/
+
+# Local GitHub Security DevSecOps Incident Escalation folder
+.github/security-devsecops-incident-escalation/
+
+# Local GitHub Security DevSecOps Incident De-escalation folder
+.github/security-devsecops-incident-de-escalation/
+
+# Local GitHub Security DevSecOps Incident Triage folder
+.github/security-devsecops-incident-triage/
+
+# Local GitHub Security DevSecOps Incident Prioritization folder
+.github/security-devsecops-incident-prioritization/
+
+# Local GitHub Security DevSecOps Incident Classification folder
+.github/security-devsecops-incident-classification/
+
+# Local GitHub Security DevSecOps Incident Categorization folder
+.github/security-devsecops-incident-categorization/
+
+# Local GitHub Security DevSecOps Incident Tagging folder
+.github/security-devsecops-incident-tagging/
+
+# Local GitHub Security DevSecOps Incident Labeling folder
+.github/security-devsecops-incident-labeling/
+
+# Local GitHub Security DevSecOps Incident Annotation folder
+.github/security-devsecops-incident-annotation/
+
+# Local GitHub Security DevSecOps Incident Documentation folder
+.github/security-devsecops-incident-documentation/
+
+# Local GitHub Security DevSecOps Incident Reporting folder
+.github/security-devsecops-incident-reporting/
+
+# Local GitHub Security DevSecOps Incident Analytics folder
+.github/security-devsecops-incident-analytics/
+
+# Local GitHub Security DevSecOps Incident Metrics folder
+.github/security-devsecops-incident-metrics/
+
+# Local GitHub Security DevSecOps Incident KPIs folder
+.github/security-devsecops-incident-kpis/
+
+# Local GitHub Security DevSecOps Incident SLAs folder
+.github/security-devsecops-incident-slas/
+
+# Local GitHub Security DevSecOps Incident SLOs folder
+.github/security-devsecos-slos/
+
+# Local GitHub Security DevSecOps Incident SLIs folder
+.github/security-devsecos-slis/
+
+# Local GitHub Security DevSecOps Incident Error Budgets folder
+.github/security-devsecops-incident-error-budgets/
+
+# Local GitHub Security DevSecOps Incident Response folder
+.github/security-devsecops-incident-response/
+
+# Local GitHub Security DevSecOps Incident Management folder
+.github/security-devsecops-incident-management/
+
+# Local GitHub Security DevSecOps Incident Tracking folder
+.github/security-devsecops-incident-tracking/
+
+# Local GitHub Security DevSecOps Incident Resolution folder
+.github/security-devsecops-incident-resolution/
+
+# Local GitHub Security DevSecOps Incident Prevention folder
+.github/security-devsecops-incident-prevention/
+
+# Local GitHub Security DevSecOps Incident Mitigation folder
+.github/security-devsecops-incident-mitigation/
+
+# Local GitHub Security DevSecOps Incident Recovery folder
+.github/security-devsecops-incident-recovery/
+
+# Local GitHub Security DevSecOps Incident Analysis folder
+.github/security-devsecops-incident-analysis/
+
+# Local GitHub Security DevSecOps Incident Review folder
+.github/security-devsecops-incident-review/
+
+# Local GitHub Security DevSecOps Incident Learning folder
+.github/security-devsecops-incident-learning/
+
+# Local GitHub Security DevSecOps Incident Documentation folder
+.github/security-devsecops-incident-documentation/
+
+# Local GitHub Security DevSecOps Incident Communication folder
+.github/security-devsecops-incident-communication/
+
+# Local GitHub Security DevSecOps Incident Coordination folder
+.github/security-devsecops-incident-coordination/
+
+# Local GitHub Security DevSecOps Incident Collaboration folder
+.github/security-devsecops-incident-collaboration/
+
+# Local GitHub Security DevSecOps Incident Escalation folder
+.github/security-devsecops-incident-escalation/
+
+# Local GitHub Security DevSecOps Incident De-escalation folder
+.github/security-devsecops-incident-de-escalation/
+
+# Local GitHub Security DevSecOps Incident Triage folder
+.github/security-devsecops-incident-triage/
+
+# Local GitHub Security DevSecOps Incident Prioritization folder
+.github/security-devsecops-incident-prioritization/
+
+# Local GitHub Security DevSecOps Incident Classification folder
+.github/security-devsecops-incident-classification/
+
+# Local GitHub Security DevSecOps Incident Categorization folder
+.github/security-devsecops-incident-categorization/
+
+# Local GitHub Security DevSecOps Incident Tagging folder
+.github/security-devsecops-incident-tagging/
+
+# Local GitHub Security DevSecOps Incident Labeling folder
+.github/security-devsecops-incident-labeling/
+
+# Local GitHub Security DevSecOps Incident Annotation folder
+.github/security-devsecops-incident-annotation/
+
+# Local GitHub Security DevSecOps Incident Documentation folder
+.github/security-devsecops-incident-documentation/
+
+# Local GitHub Security DevSecOps Incident Reporting folder
+.github/security-devsecops-incident-reporting/
+
+# Local GitHub Security DevSecOps Incident Analytics folder
+.github/security-devsecops-incident-analytics/
+
+# Local GitHub Security DevSecOps Incident Metrics folder
+.github/security-devsecops-incident-metrics/
+
+# Local GitHub Security DevSecOps Incident KPIs folder
+.github/security-devsecops-incident-kpis/
+
+# Local GitHub Security DevSecOps Incident SLAs folder
+.github/security-devsecops-incident-slas/
+
+# Local GitHub Security DevSecOps Incident SLOs folder
+.github/security-devsecos-slos/
+
+# Local GitHub Security DevSecOps Incident SLIs folder
+.github/security-devsecos-slis/
+
+# Local GitHub Security DevSecOps Incident Error Budgets folder
+.github/security-devsecops-incident-error-budgets/
+
+# Local GitHub Security DevSecOps Incident Response folder
+.github/security-devsecops-incident-response/
+
+# Local GitHub Security DevSecOps Incident Management folder
+.github/security-devsecops-incident-management/
+
+# Local GitHub Security DevSecOps Incident Tracking folder
+.github/security-devsecops-incident-tracking/
+
+# Local GitHub Security DevSecOps Incident Resolution folder
+.github/security-devsecops-incident-resolution/
+
+# Local GitHub Security DevSecOps Incident Prevention folder
+.github/security-devsecops-incident-prevention/
+
+# Local GitHub Security DevSecOps Incident Mitigation folder
+.github/security-devsecops-incident-mitigation/
+
+# Local GitHub Security DevSecOps Incident Recovery folder
+.github/security-devsecops-incident-recovery/
+
+# Local GitHub Security DevSecOps Incident Analysis folder
+.github/security-devsecops-incident-analysis/
+
+# Local GitHub Security DevSecOps Incident Review folder
+.github/security-devsecops-incident-review/
+
+# Local GitHub Security DevSecOps Incident Learning folder
+.github/security-devsecops-incident-learning/
+
+# Local GitHub Security DevSecOps Incident Documentation folder
+.github/security-devsecops-incident-documentation/
+
+# Local GitHub Security DevSecOps Incident Communication folder
+.github/security-devsecops-incident-communication/
+
+# Local GitHub Security DevSecOps Incident Coordination folder
+.github/security-devsecops-incident-coordination/
+
+# Local GitHub Security DevSecOps Incident Collaboration folder
+.github/security-devsecops-incident-collaboration/
+
+# Local GitHub Security DevSecOps Incident Escalation folder
+.github/security-devsecops-incident-escalation/
+
+# Local GitHub Security DevSecOps Incident De-escalation folder
+.github/security-devsecops-incident-de-escalation/
+
+# Local GitHub Security DevSecOps Incident Triage folder
+.github/security-devsecops-incident-triage/
+
+# Local GitHub Security DevSecOps Incident Prioritization folder
+.github/security-devsecops-incident-prioritization/
+
+# Local GitHub Security DevSecOps Incident Classification folder
+.github/security-devsecops-incident-classification/
+
+# Local GitHub Security DevSecOps Incident Categorization folder
+.github/security-devsecops-incident-categorization/
+
+# Local GitHub Security DevSecOps Incident Tagging folder
+.github/security-devsecops-incident-tagging/
+
+# Local GitHub Security DevSecOps Incident Labeling folder
+.github/security-devsecops-incident-labeling/
+
+# Local GitHub Security DevSecOps Incident Annotation folder
+.github/security-devsecops-incident-annotation/
+
+# Local GitHub Security DevSecOps Incident Documentation folder
+.github/security-devsecops-incident-documentation/
+
+# Local GitHub Security DevSecOps Incident Reporting folder
+.github/security-devsecops-incident-reporting/
+
+# Local GitHub Security DevSecOps Incident Analytics folder
+.github/security-devsecops-incident-analytics/
+
+# Local GitHub Security DevSecOps Incident Metrics folder
+.github/security-devsecops-incident-metrics/
+
+# Local GitHub Security DevSecOps Incident KPIs folder
+.github/security-devsecops-incident-kpis/
+
+# Local GitHub Security DevSecOps Incident SLAs folder
+.github/security-devsecops-incident-slas/
+
+# Local GitHub Security DevSecOps Incident SLOs folder
+.github/security-devsecos-slos/
+
+# Local GitHub Security DevSecOps Incident SLIs folder
+.github/security-devsecos-slis/
+
+# Local GitHub Security DevSecOps Incident Error Budgets folder
+.github/security-devsecops-incident-error-budgets/
+
+# Local GitHub Security DevSecOps Incident Response folder
+.github/security-devsecops-incident-response/
+
+# Local GitHub Security DevSecOps Incident Management folder
+.github/security-devsecops-incident-management/
+
+# Local GitHub Security DevSecOps Incident Tracking folder
+.github/security-devsecops-incident-tracking/
+
+# Local GitHub Security DevSecOps Incident Resolution folder
+.github/security-devsecops-incident-resolution/
+
+# Local GitHub Security DevSecOps Incident Prevention folder
+.github/security-devsecops-incident-prevention/
+
+# Local GitHub Security DevSecOps Incident Mitigation folder
+.github/security-devsecops-incident-mitigation/
+
+# Local GitHub Security DevSecOps Incident Recovery folder
+.github/security-devsecops-incident-recovery/
+
+# Local GitHub Security DevSecOps Incident Analysis folder
+.github/security-devsecops-incident-analysis/
+
+# Local GitHub Security DevSecOps Incident Review folder
+.github/security-devsecops-incident-review/
+
+# Local GitHub Security DevSecOps Incident Learning folder
+.github/security-devsecops-incident-learning/
+
+# Local GitHub Security DevSecOps Incident Documentation folder
+.github/security-devsecops-incident-documentation/
+
+# Local GitHub Security DevSecOps Incident Communication folder
+.github/security-devsecops-incident-communication/
+
+# Local GitHub Security DevSecOps Incident Coordination folder
+.github/security-devsecops-incident-coordination/
+
+# Local GitHub Security DevSecOps Incident Collaboration folder
+.github/security-devsecops-incident-collaboration/
+
+# Local GitHub Security DevSecOps Incident Escalation folder
+.github/security-devsecops-incident-escalation/
+
+# Local GitHub Security DevSecOps Incident De-escalation folder
+.github/security-devsecops-incident-de-escalation/
+
+# Local GitHub Security DevSecOps Incident Triage folder
+.github/security-devsecops-incident-triage/
+
+# Local GitHub Security DevSecOps Incident Prioritization folder
+.github/security-devsecops-incident-prioritization/
+
+# Local GitHub Security DevSecOps Incident Classification folder
+.github/security-devsecops-incident-classification/
+
+# Local GitHub Security DevSecOps Incident Categorization folder
+.github/security-devsecops-incident-categorization/
+
+# Local GitHub Security DevSecOps Incident Tagging folder
+.github/security-devsecops-incident-tagging/
+
+# Local GitHub Security DevSecOps Incident Labeling folder
+.github/security-devsecops-incident-labeling/
+
+# Local GitHub Security DevSecOps Incident Annotation folder
+.github/security-devsecops-incident-annotation/
+
+# Local GitHub Security DevSecOps Incident Documentation folder
+.github/security-devsecops-incident-documentation/
+
+# Local GitHub Security DevSecOps Incident Reporting folder
+.github/security-devsecops-incident-reporting/
+
+# Local GitHub Security DevSecOps Incident Analytics folder
+.github/security-devsecops-incident-analytics/
+
+# Local GitHub Security DevSecOps Incident Metrics folder
+.github/security-devsecops-incident-metrics/
+
+# Local GitHub Security DevSecOps Incident KPIs folder
+.github/security-devsecops-incident-kpis/
+
+# Local GitHub Security DevSecOps Incident SLAs folder
+.github/security-devsecops-incident-slas/
+
+# Local GitHub Security DevSecOps Incident SLOs folder
+.github/security-devsecos-slos/
+
+# Local GitHub Security DevSecOps Incident SLIs folder
+.github/security-devsecos-slis/
+
+# Local GitHub Security DevSecOps Incident Error Budgets folder
+.github/security-devsecops-incident-error-budgets/
+
+# Local GitHub Security DevSecOps Incident Response folder
+.github/security-devsecops-incident-response/
+
+# Local GitHub Security DevSecOps Incident Management folder
+.github/security-devsecops-incident-management/
+
+# Local GitHub Security DevSecOps Incident Tracking folder
+.github/security-devsecops-incident-tracking/
+
+# Local GitHub Security DevSecOps Incident Resolution folder
+.github/security-devsecops-incident-resolution/
+
+# Local GitHub Security DevSecOps Incident Prevention folder
+.github/security-devsecops-incident-prevention/
+
+# Local GitHub Security DevSecOps Incident Mitigation folder
+.github/security-devsecops-incident-mitigation/
+
+# Local GitHub Security DevSecOps Incident Recovery folder
+.github/security-devsecops-incident-recovery/
+
+# Local GitHub Security DevSecOps Incident Analysis folder
+.github/security-devsecops-incident-analysis/
+
+# Local GitHub Security DevSecOps Incident Review folder
+.github/security-devsecops-incident-review/
+
+# Local GitHub Security DevSecOps Incident Learning folder
+.github/security-devsecops-incident-learning/
+
+# Local GitHub Security DevSecOps Incident Documentation folder
+.github/security-devsecops-incident-documentation/
+
+# Local GitHub Security DevSecOps Incident Communication folder
+.github/security-devsecops-incident-communication/
+
+# Local GitHub Security DevSecOps Incident Coordination folder
+.github/security-devsecops-incident-coordination/
+
+# Local GitHub Security DevSecOps Incident Collaboration folder
+.github/security-devsecops-incident-collaboration/
+
+# Local GitHub Security DevSecOps Incident Escalation folder
+.github/security-devsecops-incident-escalation/
+
+# Local GitHub Security DevSecOps Incident De-escalation folder
+.github/security-devsecops-incident-de-escalation/
+
+# Local GitHub Security DevSecOps Incident Triage folder
+.github/security-devsecops-incident-triage/
+
+# Local GitHub Security DevSecOps Incident Prioritization folder
+.github/security-devsecops-incident-prioritization/
+
+# Local GitHub Security DevSecOps Incident Classification folder
+.github/security-devsecops-incident-classification/
+
+# Local GitHub Security DevSecOps Incident Categorization folder
+.github/security-devsecops-incident-categorization/
+
+# Local GitHub Security DevSecOps Incident Tagging folder
+.github/security-devsecops-incident-tagging/
+
+# Local GitHub Security DevSecOps Incident Labeling folder
+.github/security-devsecops-incident-labeling/
+
+# Local GitHub Security DevSecOps Incident Annotation folder
+.github/security-devsecops-incident-annotation/
+
+# Local GitHub Security DevSecOps Incident Documentation folder
+.github/security-devsecops-incident-documentation/
+
+# Local GitHub Security DevSecOps Incident Reporting folder
+.github/security-devsecops-incident-reporting/
+
+# Local GitHub Security DevSecOps Incident Analytics folder
+.github/security-devsecops-incident-analytics/
+
+# Local GitHub Security DevSecOps Incident Metrics folder
+.github/security-devsecops-incident-metrics/
+
+# Local GitHub Security DevSecOps Incident KPIs folder
+.github/security-devsecops-incident-kpis/
+
+# Local GitHub Security DevSecOps Incident SLAs folder
+.github/security-devsecops-incident-slas/
+
+# Local GitHub Security DevSecOps Incident SLOs folder
+.github/security-devsecos-slos/
+
+# Local GitHub Security DevSecOps Incident SLIs folder
+.github/security-devsecos-slis/
+
+# Local GitHub Security DevSecOps Incident Error Budgets folder
+.github/security-devsecops-incident-error-budgets/
+
+# Local GitHub Security DevSecOps Incident Response folder
+.github/security-devsecops-incident-response/
+
+# Local GitHub Security DevSecOps Incident Management folder
+.github/security-devsecops-incident-management/
+
+# Local GitHub Security DevSecOps Incident Tracking folder
+.github/security-devsecops-incident-tracking/
+
+# Local GitHub Security DevSecOps Incident Resolution folder
+.github/security-devsecops-incident-resolution/
+
+#
